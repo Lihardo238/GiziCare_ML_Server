@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# YOLO inputs & outputs
+input/
+runs/
+
+# Models
+spare-model/
+*.pt
+*.onnx
+
+# Logs
+*.log
